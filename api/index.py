@@ -65,6 +65,3 @@ def weather_api():
 
     weather_info = get_weather(location_id)
     return jsonify({"result": weather_info})
-
-if __name__ == '__main__':
-    app.run()
